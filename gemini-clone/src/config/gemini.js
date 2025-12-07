@@ -2,7 +2,7 @@
 
 import { GoogleGenAI } from "@google/genai";
 
-const ai = new GoogleGenAI({ apiKey: "AIzaSyAY0tNq7ZsQWQpvbog0UEtU4u3j00nKH4M" });
+const ai = new GoogleGenAI({ apiKey: import.meta.env.VITE_GEMINI_API_KEY });
 
 async function runChat(prompt) {
   const response = await ai.models.generateContent({
